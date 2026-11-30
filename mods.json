@@ -1,6 +1,6 @@
 {
-  "seq": 20261130163258,
-  "generated": "2026-11-30 16:32:58",
+  "seq": 20261130180720,
+  "generated": "2026-11-30 18:07:20",
   "updater_version": 3,
   "packages": [
     {
@@ -15,9 +15,9 @@
     },
     {
       "Name": "FiresGhettoNetworking",
-      "Version": "1.6.51",
-      "Url": "https://thunderstore.io/package/download/VerdantsAscent/FiresGhettoNetworking/1.6.51/",
-      "Sha256": "E3CD0035A448F51423A0F0ED33934A27C611429DFC6C688440DEE01C8441F8AB",
+      "Version": "1.6.112",
+      "Url": "https://thunderstore.io/package/download/VerdantsAscent/FiresGhettoNetworking/1.6.112/",
+      "Sha256": "F76CB4A344D7EFAFD3681050EE7E3F20B68D5DE3A32BE121E630BA9FA243C393",
       "Source": "plugins",
       "Target": "BepInEx/plugins",
       "Include": null,
@@ -25,9 +25,9 @@
     },
     {
       "Name": "RunicCharacterVault",
-      "Version": "1.0.4",
-      "Url": "https://thunderstore.io/package/download/Chazman/RunicCharacterVault/1.0.4/",
-      "Sha256": "87E22C85238CA91308AE4418F4296EE7D83A07B35429754A486AE9BB7A7C432C",
+      "Version": "1.0.4-amysv1",
+      "Url": "https://raw.githubusercontent.com/amya404/amysv-mods/main/mods/RunicCharacterVault-1.0.4-amysv1.zip",
+      "Sha256": "9C3BD1F0BEC40DD0211484E9D9AE149150C0005389B481538FBCF0D1C49A1EB5",
       "Source": "plugins",
       "Target": "BepInEx/plugins",
       "Include": null,
@@ -35,9 +35,9 @@
     },
     {
       "Name": "Jotunn",
-      "Version": "2.30.2",
-      "Url": "https://thunderstore.io/package/download/ValheimModding/Jotunn/2.30.2/",
-      "Sha256": "8AAE92DA2BE0EB6820CD4CF57E2F6C1D6AD0D738D4915966E7C3D7A94E9A9B0F",
+      "Version": "2.30.3",
+      "Url": "https://thunderstore.io/package/download/ValheimModding/Jotunn/2.30.3/",
+      "Sha256": "4DF17317385AC0908057FA1E3AB4465EB45B858E90F43F8EDC399BCFA979922C",
       "Source": "plugins",
       "Target": "BepInEx/plugins/Jotunn",
       "Include": [
@@ -85,9 +85,9 @@
   "admin_packages": [
     {
       "Name": "Server_devcommands",
-      "Version": "1.116.0",
-      "Url": "https://thunderstore.io/package/download/JereKuusela/Server_devcommands/1.116.0/",
-      "Sha256": "3782B6D83922AF5E40473E884BECA0AC3FCC41C89848A2AE68773A0868F5FB97",
+      "Version": "1.117.0",
+      "Url": "https://thunderstore.io/package/download/JereKuusela/Server_devcommands/1.117.0/",
+      "Sha256": "7089E8353DC0C383BBCE7BA0A1B225BE91ABE55D77C54D19C1ADD712492C73B9",
       "Source": ".",
       "Target": "BepInEx/plugins/ServerDevcommands",
       "Include": [
