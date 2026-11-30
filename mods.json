@@ -1,7 +1,7 @@
 {
-  "seq": 20261118181312,
-  "generated": "2026-11-18 18:13:12",
-  "updater_version": 1,
+  "seq": 20261130161053,
+  "generated": "2026-11-30 16:10:53",
+  "updater_version": 2,
   "packages": [
     {
       "Name": "BepInExPack_Valheim",
