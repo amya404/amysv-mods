@@ -1,6 +1,6 @@
 {
-  "seq": 20261130180720,
-  "generated": "2026-11-30 18:07:20",
+  "seq": 20270101182135,
+  "generated": "2027-01-01 18:21:35",
   "updater_version": 3,
   "packages": [
     {
@@ -114,6 +114,19 @@
       "Target": "BepInEx/plugins/AdvancedTerrainModifiers",
       "Include": [
         "TerrainTools.dll"
+      ],
+      "Role": "admin"
+    },
+    {
+      "Name": "RunicBuildCamera",
+      "Version": "1.0.10",
+      "Url": "https://thunderstore.io/package/download/Chazman/RunicBuildCamera/1.0.10/",
+      "Sha256": "DECFF0907DAD2B04C4FE97EED2C78FA2582072EE24CC634EF6670FD31C88C904",
+      "Source": ".",
+      "Target": "BepInEx/plugins/RunicBuildCamera",
+      "Include": [
+        "RunicBuildCamera.dll",
+        "English.json"
       ],
       "Role": "admin"
     }
