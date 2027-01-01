@@ -1,6 +1,6 @@
 {
-  "seq": 20270101182135,
-  "generated": "2027-01-01 18:21:35",
+  "seq": 20270101191320,
+  "generated": "2027-01-01 19:13:20",
   "updater_version": 3,
   "packages": [
     {
@@ -127,6 +127,42 @@
       "Include": [
         "RunicBuildCamera.dll",
         "English.json"
+      ],
+      "Role": "admin"
+    },
+    {
+      "Name": "SnapPoints",
+      "Version": "1.0.0",
+      "Url": "https://thunderstore.io/package/download/FlyingHose/SnapPoints/1.0.0/",
+      "Sha256": "E13E9163A29B1230C6FF6268B699F966D029C8D094AA9881217E0131316538EE",
+      "Source": "plugins",
+      "Target": "BepInEx/plugins/SnapPoints",
+      "Include": [
+        "YesuBuildKit.SnapPoints.dll"
+      ],
+      "Role": "admin"
+    },
+    {
+      "Name": "EulersRuler",
+      "Version": "1.9.0",
+      "Url": "https://thunderstore.io/package/download/ComfyMods/EulersRuler/1.9.0/",
+      "Sha256": "1F5E64000F918A8CA54609855BA0580E497CEB51A4073D5B4A9E9B4FF8722015",
+      "Source": ".",
+      "Target": "BepInEx/plugins/EulersRuler",
+      "Include": [
+        "EulersRuler.dll"
+      ],
+      "Role": "admin"
+    },
+    {
+      "Name": "Extra_Snap_Points_Made_Easy",
+      "Version": "2.3.0",
+      "Url": "https://thunderstore.io/package/download/Searica/Extra_Snap_Points_Made_Easy/2.3.0/",
+      "Sha256": "1748208AF6E5218CB9798C8462B50C0A93C1078D0A69908DF56F3AA725E6645F",
+      "Source": ".",
+      "Target": "BepInEx/plugins/ExtraSnapPointsMadeEasy",
+      "Include": [
+        "ExtraSnapsMadeEasy.dll"
       ],
       "Role": "admin"
     }
